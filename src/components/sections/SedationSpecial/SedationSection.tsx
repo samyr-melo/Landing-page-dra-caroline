@@ -123,7 +123,7 @@ export function SedationSection() {
                 rel="noopener noreferrer"
                 className="inline-flex rounded-xl bg-pink-500 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-pink-600 transition-colors"
               >
-                Falar com a Especialista sobre Sedação
+                Falar com a Dra. Caroline
               </a>
             </div>
           </ScrollReveal>
