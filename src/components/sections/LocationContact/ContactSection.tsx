@@ -31,7 +31,7 @@ export function ContactSection() {
             Venha conhecer o nosso consultório
           </h2>
           <p className="mt-3 text-slate-600 text-base">
-            Ambiente acolhedor, pensado e adaptado para receber crianças e famílias em Manaus.
+            Ambiente acolhedor, pensado e adaptado para receber pacientes e famílias em Manaus.
           </p>
         </div>
 

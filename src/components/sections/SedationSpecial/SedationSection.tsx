@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { ShieldCheck, Heart, Activity } from 'lucide-react';
+import { ShieldCheck, Heart, Activity, CheckCircle2, Users, Stethoscope } from 'lucide-react';
 import { clinicData } from '@/data/clinicInfo';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
 
@@ -38,12 +38,35 @@ const procedureImages = [
   },
 ];
 
+const sedationDetails = [
+  {
+    icon: Users,
+    title: 'Para quem é indicada',
+    items: [
+      'Pacientes com medo ou ansiedade em relação ao dentista.',
+      'Pacientes com necessidades especiais (TEA e PCD), como apoio ao acolhimento.',
+      'Quem precisa de procedimentos mais longos e deseja mais conforto.',
+      'Sempre após avaliação da Dra. Caroline, que confirma se a sedação é necessária e segura.',
+    ],
+  },
+  {
+    icon: Stethoscope,
+    title: 'O que dá para fazer com sedação',
+    items: [
+      'Tratamento de canal.',
+      'Extrações.',
+      'Restaurações.',
+      'Outros procedimentos odontológicos, com mais tranquilidade para o paciente.',
+    ],
+  },
+];
+
 export function SedationSection() {
   const points = [
     {
       icon: ShieldCheck,
       title: 'Segurança e Consciência',
-      desc: 'A criança não dorme profundamente; permanece calma, acordada e apta a responder a estímulos verbais simples.',
+      desc: 'O paciente não dorme profundamente; permanece calmo, consciente, respirando normalmente e respondendo aos comandos.',
     },
     {
       icon: Activity,
@@ -70,7 +93,10 @@ export function SedationSection() {
               Como funciona a Sedação Consciente na prática?
             </h2>
             <p className="text-base text-slate-600 leading-relaxed">
-              Muitos pais têm receio ao ouvir falar de sedação. No nosso consultório em Manaus, a técnica é administrada de forma leve e segura, permitindo que a criança relaxe sem perder a consciência.
+              Muitos pacientes e famílias têm receio ao ouvir falar de sedação. No nosso consultório em Manaus, a técnica é administrada de forma leve e segura, permitindo que o paciente relaxe sem perder a consciência.
+            </p>
+            <p className="text-base text-slate-600 leading-relaxed">
+              <strong className="text-slate-800">O que é?</strong> A sedação consciente utiliza o <strong className="text-slate-800">óxido nitroso</strong>, conhecido como &ldquo;gás do riso&rdquo;. Ele promove relaxamento e reduz a ansiedade sem fazer o paciente dormir: durante todo o atendimento, o paciente permanece consciente, responde aos comandos normalmente e é monitorado continuamente, seguindo protocolos rigorosos de segurança.
             </p>
 
             <div className="space-y-4 pt-2">
@@ -92,7 +118,7 @@ export function SedationSection() {
 
             <div className="pt-2">
               <a
-                href={`https://wa.me/${clinicData.whatsappNumber}?text=${encodeURIComponent('Olá! Dra. Caroline! Gostaria de tirar dúvidas sobre a sedação consciente para o meu filho.')}`}
+                href={`https://wa.me/${clinicData.whatsappNumber}?text=${encodeURIComponent('Olá, Dra. Caroline! Gostaria de tirar dúvidas sobre a sedação consciente.')}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex rounded-xl bg-pink-500 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-pink-600 transition-colors"
@@ -136,6 +162,39 @@ export function SedationSection() {
             </div>
           </ScrollReveal>
         </div>
+
+        {/* Para quem é indicada e o que dá para fazer */}
+        <div className="mt-16 grid gap-6 md:grid-cols-2">
+          {sedationDetails.map((block, idx) => {
+            const Icon = block.icon;
+            return (
+              <ScrollReveal key={block.title} direction="up" delay={idx * 100} className="flex">
+                <div className="w-full rounded-3xl border-2 border-pink-200 bg-pink-50/40 p-6 sm:p-8">
+                  <div className="flex items-center gap-3">
+                    <div className="rounded-xl bg-pink-100 p-2.5 text-pink-600">
+                      <Icon className="h-5 w-5" />
+                    </div>
+                    <h3 className="text-lg font-extrabold text-slate-900">{block.title}</h3>
+                  </div>
+                  <ul className="mt-5 space-y-3">
+                    {block.items.map((item) => (
+                      <li key={item} className="flex gap-2.5 text-sm text-slate-600 leading-relaxed">
+                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-pink-500" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </ScrollReveal>
+            );
+          })}
+        </div>
+
+        <ScrollReveal direction="up" delay={200}>
+          <p className="mt-6 text-center text-sm text-slate-500 max-w-2xl mx-auto">
+            Nem todo paciente precisa de sedação. Antes de indicá-la, a Dra. Caroline realiza uma avaliação completa para verificar se ela é realmente necessária e segura para cada caso.
+          </p>
+        </ScrollReveal>
       </div>
     </section>
   );

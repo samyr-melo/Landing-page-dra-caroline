@@ -20,7 +20,7 @@ export const initialServices: ServiceItem[] = [
   {
     id: 'sedacao-consciente',
     title: 'Sedação Consciente',
-    shortDescription: 'Procedimento seguro e tranquilo para controle de ansiedade e conforto completo da criança durante o atendimento.',
+    shortDescription: 'Procedimento seguro e tranquilo para controle de ansiedade e conforto completo do paciente durante o atendimento.',
     iconName: 'Smile',
     badge: 'Destaque',
   },

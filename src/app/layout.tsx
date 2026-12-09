@@ -5,7 +5,7 @@ import { clinicData } from '@/data/clinicInfo';
 export const metadata: Metadata = {
   title: `${clinicData.name} | Cirurgiã Dentista e Sedação Consciente em Manaus`,
   description:
-    'Atendimento odontológico humanizado para crianças, bebés e pacientes com necessidades especiais (TEA e PCD) em Manaus. Sedação consciente com conforto e segurança.',
+    'Atendimento odontológico humanizado para crianças, bebês e pacientes com necessidades especiais (TEA e PCD) em Manaus. Sedação consciente com conforto e segurança.',
   keywords: [
     'cirurgiã dentista em Manaus',
     'sedação consciente infantil Manaus',
