@@ -29,6 +29,17 @@ interface GooglePlaceResponse {
   reviews?: GoogleReview[];
 }
 
+// Só aceita links https para o perfil do autor (evita links "javascript:" ou outros esquemas).
+function toSafeHttpsUrl(value?: string): string | undefined {
+  if (!value) return undefined;
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' ? url.toString() : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 export async function GET() {
   const apiKey = process.env.GOOGLE_PLACES_API_KEY;
   const placeId = process.env.GOOGLE_PLACE_ID;
@@ -69,7 +80,7 @@ export async function GET() {
       .map((review, index) => ({
         id: review.name ?? String(index),
         authorName: review.authorAttribution?.displayName ?? 'Usuário do Google',
-        authorUri: review.authorAttribution?.uri,
+        authorUri: toSafeHttpsUrl(review.authorAttribution?.uri),
         rating: review.rating ?? 0,
         publishTime: review.publishTime,
         relativePublishTimeDescription:

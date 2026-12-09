@@ -103,7 +103,7 @@ export function FaqSection() {
               </h2>
               <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-slate-600">
                 Fale com a equipe para receber orientações sobre o atendimento
-                da sua criança.
+                do paciente.
               </p>
               <a
                 href={`https://wa.me/${clinicData.whatsappNumber}?text=${encodeURIComponent('Olá! Estava na página de dúvidas do site e gostaria de esclarecer uma pergunta sobre atendimento.')}`}

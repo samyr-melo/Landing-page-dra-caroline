@@ -142,7 +142,7 @@ export function MediaSection() {
             O dia a dia do nosso consultório
           </h2>
           <p className="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
-            Conheça na prática como acolhemos com leveza, sem traumas e com recursos adaptados para cada criança.
+            Conheça na prática como acolhemos com leveza, sem traumas e com recursos adaptados para cada paciente.
           </p>
         </ScrollReveal>
 

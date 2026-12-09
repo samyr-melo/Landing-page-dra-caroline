@@ -8,6 +8,11 @@ export interface VideoReel {
   videoSrc: string;
 }
 
+// TODO(cliente): vídeos em produção para substituir os exemplos abaixo:
+//   1. Sobre a Dra. Carol (apresentação)
+//   2. O que é sedação consciente
+//   3. Como eu trabalho (como é a consulta e a estrutura do consultório, com fotos)
+// Os itens 2 e 3 atuais usam vídeos de exemplo e thumbnails do Unsplash.
 export const clinicReels: VideoReel[] = [
   {
     id: '1',

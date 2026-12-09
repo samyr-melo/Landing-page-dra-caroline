@@ -112,14 +112,33 @@
 'use client';
 
 import { useState } from 'react';
-import { clinicSpecialties, SpecialtyService } from '@/data/servicesData';
+import { clinicSpecialties, generalProcedures, SpecialtyService } from '@/data/servicesData';
 import { SpecialtyCard } from '@/components/ui/SpecialtyCard';
 import { ScrollReveal } from '@/components/ui/ScrollReveal';
-import { X, Sparkles, MessageCircle } from 'lucide-react';
+import {
+  X,
+  Sparkles,
+  MessageCircle,
+  ArrowRight,
+  Activity,
+  Scissors,
+  Sparkle,
+  ShieldPlus,
+  type LucideIcon,
+} from 'lucide-react';
 import { clinicData } from '@/data/clinicInfo';
 
+type ServiceDetails = Pick<SpecialtyService, 'title' | 'badge' | 'fullDetails'>;
+
+const procedureIcons: Record<string, LucideIcon> = {
+  canal: Activity,
+  extracao: Scissors,
+  limpeza: Sparkle,
+  restauracoes: ShieldPlus,
+};
+
 export function ServicesSection() {
-  const [selectedService, setSelectedService] = useState<SpecialtyService | null>(null);
+  const [selectedService, setSelectedService] = useState<ServiceDetails | null>(null);
 
   return (
     <section id="servicos" className="py-24 bg-white relative overflow-hidden">
@@ -133,7 +152,7 @@ export function ServicesSection() {
             Tratamentos planejados para cada fase
           </h2>
           <p className="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
-            Abordagem personalizada em Manaus que combina recursos sensoriais, afeto e suporte para crianças, bebês e pacientes especiais.
+            Abordagem personalizada em Manaus que combina recursos sensoriais, afeto e suporte para crianças, bebês e Pacientes com Necessidades Especiais (PCD).
           </p>
         </ScrollReveal>
 
@@ -156,6 +175,48 @@ export function ServicesSection() {
               />
             </ScrollReveal>
           ))}
+        </div>
+
+        {/* Outros procedimentos: cards compactos */}
+        <ScrollReveal direction="up" className="mt-20 text-center max-w-2xl mx-auto mb-10">
+          <h3 className="text-2xl font-extrabold text-slate-900 sm:text-3xl">
+            Outros procedimentos
+          </h3>
+          <p className="mt-2 text-slate-600 text-sm sm:text-base leading-relaxed">
+            Cuidado completo para a saúde bucal, com o mesmo acolhimento e, quando indicado, com sedação consciente.
+          </p>
+        </ScrollReveal>
+
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {generalProcedures.map((procedure, index) => {
+            const Icon = procedureIcons[procedure.id] ?? Sparkles;
+            return (
+              <ScrollReveal key={procedure.id} direction="up" delay={index * 100} className="flex">
+                <div className="flex w-full flex-col rounded-3xl border-2 border-pink-200 bg-white p-6 shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                  <div className="flex items-center justify-between">
+                    <div className="rounded-2xl bg-pink-100 p-3 text-pink-600">
+                      <Icon className="h-6 w-6" />
+                    </div>
+                    <span className="rounded-full bg-[#f3e8ff] px-2.5 py-1 text-[11px] font-bold text-[#9333ea]">
+                      {procedure.badge}
+                    </span>
+                  </div>
+                  <h4 className="mt-4 text-lg font-extrabold text-slate-900">{procedure.title}</h4>
+                  <p className="mt-2 flex-1 text-xs leading-relaxed text-slate-600 font-medium">
+                    {procedure.description}
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => setSelectedService(procedure)}
+                    className="mt-4 inline-flex items-center gap-1 self-start text-[11px] font-bold text-pink-600 hover:text-pink-700 transition-colors cursor-pointer"
+                  >
+                    <span>Ver mais detalhes</span>
+                    <ArrowRight className="h-3 w-3 stroke-[2.5]" />
+                  </button>
+                </div>
+              </ScrollReveal>
+            );
+          })}
         </div>
       </div>
 

@@ -8,6 +8,7 @@ export function AboutSection() {
     {
       icon: GraduationCap,
       title: 'Especialista Dedicada',
+      // TODO(cliente): a Dra. Caroline precisa enviar formação, especializações e cursos para substituir o XXXXXXX.
       desc: 'Formação em XXXXXXX e atendimento infantil preventivo.',
     },
     {

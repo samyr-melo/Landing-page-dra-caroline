@@ -12,7 +12,7 @@ export function HeroSection() {
         className="pointer-events-none absolute inset-0 bg-cover bg-center bg-no-repeat opacity-[0.20]"
         style={{
           backgroundImage:
-            'url("/assets/images/Foto%2023-01-2026,%2015%2031%2048%20(3)%20(1).png")',
+            'url("/assets/images/hero-pattern.png")',
         }}
       />
 
@@ -36,7 +36,7 @@ export function HeroSection() {
             </h1>
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-lg text-justify">
-              Atendimento odontológico acolhedor para crianças, bebês e pacientes neurodivergentes (TEA e PCD) com técnicas avançadas e sedação consciente.
+              Atendimento odontológico acolhedor para crianças, bebês e pacientes neurodivergentes (TEA e PCD) com técnicas atuais, humanizadas e sedação consciente.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3.5 pt-1">
@@ -68,21 +68,28 @@ export function HeroSection() {
             </div>
           </ScrollReveal>
 
-          {/* Lado Direito: Oculto no mobile/tablet (hidden) e visível apenas em telas grandes (lg:flex) */}
+          {/* Lado Direito: foto da Dra. Caroline (abaixo do texto no mobile, à direita no desktop) */}
           <ScrollReveal
             direction="right"
             delay={150}
-            className="hidden lg:flex items-center justify-end lg:col-span-7"
+            className="flex items-center justify-center lg:justify-end lg:col-span-7"
           >
-            <div className="relative aspect-square w-full max-w-[560px] xl:max-w-[640px] 2xl:max-w-[700px] flex items-center justify-center">
-              <Image
-                src="/assets/images/Foto%2023-01-2026,%2015%2031%2048.png"
-                alt="Dra. Caroline Pamela - Odontologia Especial"
-                width={720}
-                height={720}
-                priority
-                className="w-full h-auto object-contain drop-shadow-sm select-none"
+            <div className="relative w-full max-w-[340px] sm:max-w-[400px] lg:max-w-[440px] xl:max-w-[480px]">
+              {/* Moldura decorativa atrás da foto */}
+              <div
+                aria-hidden="true"
+                className="absolute -inset-3 rotate-3 rounded-[2.75rem] bg-gradient-to-br from-pink-200 via-purple-100 to-yellow-100"
               />
+              <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] border-4 border-white shadow-xl">
+                <Image
+                  src="/assets/images/draCaroline/DSC02588.jpg"
+                  alt="Dra. Caroline Pamela, cirurgiã-dentista, sorrindo no consultório"
+                  fill
+                  priority
+                  sizes="(min-width: 1280px) 480px, (min-width: 1024px) 440px, (min-width: 640px) 400px, 340px"
+                  className="object-cover object-[center_30%] select-none"
+                />
+              </div>
             </div>
           </ScrollReveal>
         </div>
