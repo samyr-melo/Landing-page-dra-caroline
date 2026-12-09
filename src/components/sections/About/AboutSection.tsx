@@ -7,9 +7,8 @@ export function AboutSection() {
   const highlights = [
     {
       icon: GraduationCap,
-      title: 'Especialista Dedicada',
-      // TODO(cliente): a Dra. Caroline precisa enviar formação, especializações e cursos para substituir o XXXXXXX.
-      desc: 'Formação em XXXXXXX e atendimento infantil preventivo.',
+      title: 'Pós-graduanda em Odontologia para Pacientes com Necessidades Especiais',
+      desc: 'Habilitada em Sedação Consciente.',
     },
     {
       icon: Stethoscope,
@@ -54,7 +53,7 @@ export function AboutSection() {
               Cuidado humanizado que acolhe toda a família
             </h2>
             <p className="text-base text-slate-600 leading-relaxed text-justify">
-              A missão da Dra. Caroline Pamela é proporcionar um ambiente acolhedor em seu consultório, auxiliando os pacientes a superarem possíveis traumas por meio de um atendimento diferenciado, leve e humanizado. Especialista em Odontologia para Pacientes com Necessidades Especiais (OPNE), seu trabalho é guiado por sensibilidade, respeito e constante adaptação às necessidades de cada pessoa, sempre promovendo segurança, confiança e bem-estar.
+              A missão da Dra. Caroline Pamela é proporcionar um ambiente acolhedor em seu consultório, auxiliando os pacientes a superarem possíveis traumas por meio de um atendimento diferenciado, leve e humanizado. Atua na área de Odontologia para Pacientes com Necessidades Especiais (OPNE), seu trabalho é guiado por sensibilidade, respeito e constante adaptação às necessidades de cada pessoa, sempre promovendo segurança, confiança e bem-estar.
             </p>
 
             <div className="grid gap-4 sm:grid-cols-2 pt-2">
