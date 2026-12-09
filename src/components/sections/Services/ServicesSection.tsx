@@ -152,7 +152,7 @@ export function ServicesSection() {
             Tratamentos planejados para cada fase
           </h2>
           <p className="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
-            Abordagem personalizada em Manaus que combina recursos sensoriais, afeto e suporte para crianças, bebês e Pacientes com Necessidades Especiais (PCD).
+            Abordagem personalizada em Manaus que combina recursos sensoriais, afeto e suporte para Pacientes com Necessidades Especiais (PCD).
           </p>
         </ScrollReveal>
 
