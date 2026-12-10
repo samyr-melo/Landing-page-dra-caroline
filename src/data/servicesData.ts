@@ -14,7 +14,7 @@ export const clinicSpecialties: SpecialtyService[] = [
     badge: 'Destaque',
     description:
       'Procedimento seguro para pacientes com fobia, medo extremo ou que necessitam de intervenções longas sem traumas.',
-    imageSrc: '/assets/images/sedacao/Bianca.jpg', // Substitua pela foto com a máscara
+    imageSrc: '/assets/images/sedacao/sedacao-03.jpg', // Substitua pela foto com a máscara
     fullDetails:
       'A sedação consciente com óxido nitroso relaxa o paciente, mantendo todos os reflexos vitais ativos e permitindo um tratamento totalmente indolor e tranquilo.',
   },

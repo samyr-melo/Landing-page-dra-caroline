@@ -44,7 +44,7 @@ Itens marcados com **[BLOQUEADO]** dependem de material da cliente. Prepare a es
   - **Limpeza Dental**
   - **Restaurações**
 - Cada item precisa de `id`, `title`, `badge`, `description`, `imageSrc` e `fullDetails`. Escreva descrições curtas, genéricas e acolhedoras, sem prometer resultados.
-- Imagens: usar as fotos já existentes em `public/assets/images/` quando combinarem (ex.: `sedacao/Sedação para canal endodôntico.jpg` para Canal, `sedacao/Foto dente 64 restaurado.png` para Restaurações). Onde não houver foto adequada, deixar TODO.
+- Imagens: usar as fotos já existentes em `public/assets/images/` quando combinarem (ex.: `sedacao/sedacao-08.jpg` para Canal, `sedacao/sedacao-05.png` para Restaurações). Onde não houver foto adequada, deixar TODO.
 - Revisar "Reabilitação & Cirurgia", que hoje já cita restaurações, para não duplicar conteúdo.
 - Verificar o layout do grid com 7 cards (a regra atual centraliza o último card quando o total é ímpar). Considerar cards menores para os procedimentos gerais, ou uma lista/grade secundária "Outros procedimentos".
 

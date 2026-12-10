@@ -5,35 +5,35 @@ import { ScrollReveal } from '@/components/ui/ScrollReveal';
 
 const procedureImages = [
   {
-    src: '/assets/images/sedacao/Foto%20-%20Luciley%20.jpg',
+    src: '/assets/images/sedacao/sedacao-01.jpg',
     alt: 'Atendimento odontológico infantil com sedação consciente',
   },
   {
-    src: '/assets/images/sedacao/Sedação%20theo(1).jpg',
+    src: '/assets/images/sedacao/sedacao-02.jpg',
     alt: 'Dentista acompanha criança durante atendimento com sedação consciente',
   },
   {
-    src: '/assets/images/sedacao/Bianca.jpg',
+    src: '/assets/images/sedacao/sedacao-03.jpg',
     alt: 'Criança recebendo atendimento odontológico com sedação consciente',
   },
   {
-    src: '/assets/images/sedacao/E%20heitor%20pediu%20para%20dormir%20durante%20o%20procedimento%20.jpg',
+    src: '/assets/images/sedacao/sedacao-04.jpg',
     alt: 'Atendimento odontológico infantil durante procedimento',
   },
   {
-    src: '/assets/images/sedacao/Foto%20dente%2064%20restaurado.png',
+    src: '/assets/images/sedacao/sedacao-05.png',
     alt: 'Resultado de tratamento odontológico infantil',
   },
   {
-    src: '/assets/images/sedacao/IMG-20251027-WA0079.jpg',
+    src: '/assets/images/sedacao/sedacao-06.jpg',
     alt: 'Equipe odontológica realizando atendimento infantil',
   },
   {
-    src: '/assets/images/sedacao/Pac%20Valentina..jpg',
+    src: '/assets/images/sedacao/sedacao-07.jpg',
     alt: 'Criança sendo acompanhada durante atendimento odontológico',
   },
   {
-    src: '/assets/images/sedacao/Sedac%CC%A7a%CC%83o%20para%20canal%20endodo%CC%82ntico.jpg',
+    src: '/assets/images/sedacao/sedacao-08.jpg',
     alt: 'Procedimento odontológico acompanhado pela equipe clínica',
   },
 ];
